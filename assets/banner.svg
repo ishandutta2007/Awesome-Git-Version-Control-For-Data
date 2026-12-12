@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="branch1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="branch2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.15" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#30363d" stroke-width="1" opacity="0.35">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="200" y1="0" x2="200" y2="300" />
+    <line x1="400" y1="0" x2="400" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="800" y1="0" x2="800" y2="300" />
+    <line x1="1000" y1="0" x2="1000" y2="300" />
+  </g>
+
+  <!-- Animated Git Data Branches (Background Layer) -->
+  <g fill="none" stroke-width="3" opacity="0.75">
+    <!-- Main Branch -->
+    <path d="M 40 220 C 260 220, 340 80, 600 80 C 860 80, 940 220, 1160 220" stroke="url(#branch1)" stroke-dasharray="12 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="3s" repeatCount="indefinite" />
+    </path>
+    <!-- Feature/Data Branch -->
+    <path d="M 40 80 C 280 80, 380 240, 600 240 C 820 240, 920 80, 1160 80" stroke="url(#branch2)" stroke-dasharray="10 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="32" dur="3.5s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Animated Commit Nodes -->
+  <g filter="url(#glow)">
+    <circle r="6" fill="#38bdf8">
+      <animateMotion dur="6s" repeatCount="indefinite" path="M 40 220 C 260 220, 340 80, 600 80 C 860 80, 940 220, 1160 220" />
+    </circle>
+    <circle r="5" fill="#34d399">
+      <animateMotion dur="7s" repeatCount="indefinite" path="M 40 80 C 280 80, 380 240, 600 240 C 820 240, 920 80, 1160 80" />
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle Backdrop (ensures text is never hidden) -->
+  <rect x="140" y="72" width="920" height="156" rx="14" fill="#0d1117" fill-opacity="0.82" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f0f6fc" letter-spacing="0.5">
+    Awesome Git Version Control For Data
+  </text>
+  <text x="600" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#8b949e">
+    Curated Open-Source Tools, Data Lakehouses, Lineage &amp; SaaS Platforms for Reproducible DataOps
+  </text>
+</svg>
