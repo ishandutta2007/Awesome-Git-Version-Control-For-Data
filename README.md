@@ -47,36 +47,36 @@ The broader DataOps and MLOps ecosystem—which underpins data version control, 
 
 ## 🛠️ Open-Source Frameworks & Libraries
 
-*Open-source tools that provide Git-style versioning, branching, lineage, and reproducibility for datasets, tables, and data pipelines (sorted by GitHub stars descending).*
+*Open-source tools that provide Git-style versioning, branching, lineage, and reproducibility for datasets, tables, and data pipelines (sorted by GitHub_Stars descending).*
 
-- **Dolt** [![GitHub stars](https://img.shields.io/github/stars/dolthub/dolt?style=social&color=white)](https://github.com/dolthub/dolt/stargazers) – A SQL database (MySQL-compatible) that you can fork, clone, branch, merge, push, and pull just like a Git repository. Every cell in a table is versioned with Git-like commit history.  
+- **Dolt** [![GitHub_Stars](https://img.shields.io/github/stars/dolthub/dolt?style=social&color=white)](https://github.com/dolthub/dolt/stargazers) – A SQL database (MySQL-compatible) that you can fork, clone, branch, merge, push, and pull just like a Git repository. Every cell in a table is versioned with Git-like commit history.  
   `https://github.com/dolthub/dolt`
 
-- **DVC (Data Version Control)** [![GitHub stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers) – The most widely adopted open-source tool for data and ML project versioning. Uses Git to version lightweight metafiles while storing large data assets in external storage (local, S3, GCS, Azure, etc.). Supports ML pipeline automation and experiment management [citation:2].  
+- **DVC (Data Version Control)** [![GitHub_Stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers) – The most widely adopted open-source tool for data and ML project versioning. Uses Git to version lightweight metafiles while storing large data assets in external storage (local, S3, GCS, Azure, etc.). Supports ML pipeline automation and experiment management [citation:2].  
   `https://github.com/iterative/dvc`
 
-- **Git LFS (Large File Storage)** [![GitHub stars](https://img.shields.io/github/stars/git-lfs/git-lfs?style=social&color=white)](https://github.com/git-lfs/git-lfs/stargazers) – An open-source Git extension that replaces large files (datasets, audio, video, model weights) with lightweight text pointers inside Git while storing the file contents on a remote server.  
+- **Git LFS (Large File Storage)** [![GitHub_Stars](https://img.shields.io/github/stars/git-lfs/git-lfs?style=social&color=white)](https://github.com/git-lfs/git-lfs/stargazers) – An open-source Git extension that replaces large files (datasets, audio, video, model weights) with lightweight text pointers inside Git while storing the file contents on a remote server.  
   `https://github.com/git-lfs/git-lfs`
 
-- **Apache Iceberg** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers) – High-performance open table format for huge analytic datasets that brings time-travel, snapshot isolation, schema evolution, and branching/tagging semantics to data lakes.  
+- **Apache Iceberg** [![GitHub_Stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers) – High-performance open table format for huge analytic datasets that brings time-travel, snapshot isolation, schema evolution, and branching/tagging semantics to data lakes.  
   `https://github.com/apache/iceberg`
 
-- **Delta Lake** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers) – Open-source storage framework that brings ACID transactions, scalable metadata handling, and time-travel versioning to data lakes and lakehouses.  
+- **Delta Lake** [![GitHub_Stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers) – Open-source storage framework that brings ACID transactions, scalable metadata handling, and time-travel versioning to data lakes and lakehouses.  
   `https://github.com/delta-io/delta`
 
-- **Pachyderm** [![GitHub stars](https://img.shields.io/github/stars/pachyderm/pachyderm?style=social&color=white)](https://github.com/pachyderm/pachyderm/stargazers) – Data versioning and reproducible data pipeline platform built on Kubernetes, offering Git-like commits, branches, and provenance for petabyte-scale datasets.  
+- **Pachyderm** [![GitHub_Stars](https://img.shields.io/github/stars/pachyderm/pachyderm?style=social&color=white)](https://github.com/pachyderm/pachyderm/stargazers) – Data versioning and reproducible data pipeline platform built on Kubernetes, offering Git-like commits, branches, and provenance for petabyte-scale datasets.  
   `https://github.com/pachyderm/pachyderm`
 
-- **lakeFS** [![GitHub stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers) – Open-source data version control for data lakes (S3, GCS, Azure Blob) providing zero-copy branching, atomic commits, merges, and rollbacks with a Git-like CLI and API.  
+- **lakeFS** [![GitHub_Stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers) – Open-source data version control for data lakes (S3, GCS, Azure Blob) providing zero-copy branching, atomic commits, merges, and rollbacks with a Git-like CLI and API.  
   `https://github.com/treeverse/lakeFS`
 
-- **Project Nessie** [![GitHub stars](https://img.shields.io/github/stars/projectnessie/nessie?style=social&color=white)](https://github.com/projectnessie/nessie/stargazers) – A transactional catalog for data lakes that enables Git-like branching, tagging, and multi-table atomic commits for Apache Iceberg tables.  
+- **Project Nessie** [![GitHub_Stars](https://img.shields.io/github/stars/projectnessie/nessie?style=social&color=white)](https://github.com/projectnessie/nessie/stargazers) – A transactional catalog for data lakes that enables Git-like branching, tagging, and multi-table atomic commits for Apache Iceberg tables.  
   `https://github.com/projectnessie/nessie`
 
-- **Oxen** [![GitHub stars](https://img.shields.io/github/stars/Oxen-AI/Oxen?style=social&color=white)](https://github.com/Oxen-AI/Oxen/stargazers) – Fast, Rust-based open-source data version control tool built for large structured and unstructured ML datasets (images, video, audio, parquet, JSON).  
+- **Oxen** [![GitHub_Stars](https://img.shields.io/github/stars/Oxen-AI/Oxen?style=social&color=white)](https://github.com/Oxen-AI/Oxen/stargazers) – Fast, Rust-based open-source data version control tool built for large structured and unstructured ML datasets (images, video, audio, parquet, JSON).  
   `https://github.com/Oxen-AI/Oxen`
 
-- **kamu** [![GitHub stars](https://img.shields.io/github/stars/kamu-data/kamu-cli?style=social&color=white)](https://github.com/kamu-data/kamu-cli/stargazers) – A local-first data lakehouse and "Git for data" based on the Open Data Fabric protocol. Provides tamper-proof ledger semantics, cryptographic integrity, stable references, and full history preservation for structured data. Can run on a laptop or scale to a cluster [citation:10].  
+- **kamu** [![GitHub_Stars](https://img.shields.io/github/stars/kamu-data/kamu-cli?style=social&color=white)](https://github.com/kamu-data/kamu-cli/stargazers) – A local-first data lakehouse and "Git for data" based on the Open Data Fabric protocol. Provides tamper-proof ledger semantics, cryptographic integrity, stable references, and full history preservation for structured data. Can run on a laptop or scale to a cluster [citation:10].  
   `https://github.com/kamu-data/kamu-cli`
 
 - **dv-platform** – A "Git for Datasets" platform for AI datasets, labeled data, and large files. Provides `add`/`commit`/`push`/`pull`/`clone`/`checkout`/`log`/`tag`/`diff`/`rollback` commands. Content-addressed storage (sha256), immutable commits, and a self-hosted server with Web UI [citation:1].  
@@ -126,3 +126,12 @@ You can also support my open-source work by buying me a coffee via my [GitHub Sp
 ---
 
 🌟 **Star this repo if you find it useful!** 🌟
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Git-Version-Control-For-Data&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Git-Version-Control-For-Data_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Git-Version-Control-For-Data_growth.svg">
+  </picture>
+</a>
